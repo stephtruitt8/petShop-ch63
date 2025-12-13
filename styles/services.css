@@ -1,0 +1,202 @@
+/* --- Page Background --- */
+body {
+    background: linear-gradient(135deg, #fdf6e4, #ffe9d6);
+    background-attachment: fixed;
+    font-family: "Poppins", sans-serif;
+}
+
+/* --- Card/Form Styling --- */
+#servicesForm {
+    background: #ffffff;
+    border-radius: 15px;
+    padding: 2rem;
+    box-shadow: 0px 5px 20px rgba(0,0,0,0.1);
+    border: none !important;
+}
+
+/* --- Labels --- */
+.form-label {
+    font-weight: 600;
+    color: #6b4f2c;
+}
+
+/* --- Inputs --- */
+.form-control {
+    border-radius: 10px;
+    border: 2px solid #eee;
+}
+
+.form-control:focus {
+    border-color: #ffb774;
+    box-shadow: 0 0 8px rgba(255, 183, 116, 0.5);
+}
+
+/* --- Navbar --- */
+.navbar {
+    background: #ffe3b3 !important;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.navbar-brand {
+    font-size: 1.4rem;
+    color: #6b4f2c !important;
+}
+
+.nav-link {
+    color: #6b4f2c !important;
+}
+
+.nav-link:hover {
+    color: #b36b1a !important;
+}
+
+/* --- Buttons --- */
+button.btn {
+    border-radius: 10px;
+    font-weight: 600;
+}
+
+.btn-primary {
+    background-color: #ff9f43;
+    border-color: #ff9f43;
+}
+
+.btn-primary:hover {
+    background-color: #f57c00;
+    border-color: #f57c00;
+}
+
+.btn-secondary {
+    background-color: #bfbfbf;
+}
+
+.btn-danger {
+    background-color: #ff6b6b;
+    border-color: #ff6b6b;
+}
+
+.btn-danger:hover {
+    background-color: #e63946;
+}
+
+/* --- Add Cute Paw Icons to Labels --- */
+.form-label::before {
+    content: "🐾 ";
+}
+
+/* --- Form Container Spacing --- */
+section.container {
+    margin-top: 40px;
+}
+
+/* ------------------------------ */
+/* 🌙 FULL DARK MODE THEME */
+/* ------------------------------ */
+
+.dark-mode {
+    background: linear-gradient(135deg, #1b1b1b, #2a2a2a) !important;
+    color: #f8f8f8 !important;
+}
+
+/* Navbar */
+.dark-mode .navbar {
+    background: #3a3a3a !important;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.6);
+}
+
+.dark-mode .navbar-brand,
+.dark-mode .nav-link {
+    color: #f5d7b5 !important; /* Warm pet-themed beige */
+}
+
+.dark-mode .nav-link:hover {
+    color: #ffb774 !important;
+}
+
+/* Form Card */
+.dark-mode #servicesForm {
+    background: #2b2b2b !important;
+    box-shadow: 0px 5px 25px rgba(0,0,0,0.7) !important;
+}
+
+/* Labels */
+.dark-mode .form-label {
+    color: #ffddb0 !important;
+}
+
+.dark-mode .form-label::before {
+    content: "🐾 ";
+    color: #ffb774;
+}
+
+/* Inputs */
+.dark-mode .form-control {
+    background-color: #3a3a3a !important;
+    color: #f5f5f5 !important;
+    border: 2px solid #555 !important;
+}
+
+.dark-mode .form-control::placeholder {
+    color: #b8b8b8 !important;
+}
+
+.dark-mode .form-control:focus {
+    border-color: #ffb774 !important;
+    box-shadow: 0 0 8px rgba(255, 183, 116, 0.6) !important;
+}
+
+/* Buttons */
+.dark-mode .btn-primary {
+    background-color: #ff9f43 !important;
+    border-color: #ff9f43 !important;
+}
+
+.dark-mode .btn-primary:hover {
+    background-color: #f57c00 !important;
+}
+
+.dark-mode .btn-secondary {
+    background-color: #666 !important;
+    border-color: #666 !important;
+}
+
+.dark-mode .btn-danger {
+    background-color: #e35d5d !important;
+    border-color: #e35d5d !important;
+}
+
+.dark-mode .btn-danger:hover {
+    background-color: #c94040 !important;
+}
+
+/* Result Section */
+.dark-mode #result {
+    background-color: #2d2d2d !important;
+    color: #f8f8f8 !important;
+    border-radius: 15px;
+}
+
+/* Section container spacing */
+.dark-mode section.container {
+    color: #f8f8f8 !important;
+}
+
+/* ------------------------------ */
+/* 🌙✨ Smooth Theme Transitions */
+/* ------------------------------ */
+
+body,
+.navbar,
+#servicesForm,
+.form-control,
+.form-label,
+.nav-link,
+.navbar-brand,
+.btn,
+#result {
+    transition: 
+        background-color 0.4s ease,
+        color 0.4s ease,
+        border-color 0.4s ease,
+        box-shadow 0.4s ease;
+}

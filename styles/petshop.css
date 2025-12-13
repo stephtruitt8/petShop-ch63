@@ -1,0 +1,99 @@
+/* --- RESET ---- */
+* {
+   font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+   text-decoration: none; 
+   margin: 0px;
+   padding: 0px;
+}
+
+/*---- VARIABLES ----*/
+/* Define the color variables with light mode by default */
+
+:root {
+    --background-color: #f4f4f4; 
+    --surface-color: #fdfdff; 
+    --text-color: #1a2744;
+    --button-color: #008fff;
+}
+
+
+.dark-mode {
+    --background-color: #1a2744; 
+    --surface-color: #23345a;; 
+    --text-color: #f4f4fb;
+    --button-color: #45adff;
+}
+
+
+
+/*---- GENERAL ----*/
+body {
+    background-color: var(--background-color);
+    transition: background-color 0.6s ease, color 0.3s ease;
+}
+
+
+#toggleContainer {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 80%;
+    margin: 0 auto;
+}
+
+#resumeContainer {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 80%;
+    margin: 0 auto;
+}
+
+#descriptionContainer {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 80%;
+    margin: 0 auto;
+}
+
+.resumeContainer {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 20%;
+    margin: 0 auto;
+}
+
+#buttonContainer {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 20%;
+    margin: 0 auto;
+}
+
+
+/*---- TEXT STYLE ----*/
+h1, h2, p {
+    color: var(--text-color);
+}
+
+
+/*---- COMPONENTS ----*/
+
+/* .center-column {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/*---- LAYOUT ----*/
+#imageContainer {
+    width: 20%;
+}
+
+#imageContainer img {
+    width: 100%;
+    border-radius: 100%;
+}
